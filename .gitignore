@@ -50,3 +50,11 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+# Data files (large CSV files)
+*.csv
+
+# Model files
+*.pkl
+
+# Generated HTML maps
+*.html
